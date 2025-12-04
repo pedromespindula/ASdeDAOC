@@ -1,0 +1,28 @@
+{
+  "produtos": [
+    {
+      "nome": "Teste",
+      "descricao": "Uma descrição",
+      "preco": 10,
+      "imagem": "https://www.fecesc.org.br/siteprincipal/wp-content/uploads/2015/06/teste.jpg",
+      "estoque": "2",
+      "id": "416d"
+    },
+    {
+      "id": "d6c8",
+      "nome": "corda 2",
+      "descricao": "sdasfda",
+      "preco": 20,
+      "imagem": "https://images.tcdn.com.br/img/img_prod/627756/corda_sisal_12mm_1_2_220_metros_corda_naval_artesanato_24_1_20200414193003.jpg",
+      "estoque": 1
+    },
+    {
+      "id": "4ae3",
+      "nome": "agua",
+      "descricao": "garrafa de agua mineral",
+      "preco": 1.5,
+      "imagem": "https://i0.wp.com/maprint.com.br/wp-content/uploads/2017/08/garrafa-de-agua-mineral-500ml.png?fit=400%2C400&ssl=1",
+      "estoque": 12
+    }
+  ]
+}
